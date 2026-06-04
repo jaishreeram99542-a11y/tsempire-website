@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TS EMPIRE | Professional Mobile Repairing & Technical Solutions</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#0F172A',
+                            accent: '#2563EB',
+                            hover: '#1D4ED8',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans antialiased">
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-brand-blue text-white shadow-md">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <div class="flex items-center space-x-2">
+                    <i class="fa-solid fa-mobile-screen-button text-3xl text-brand-accent"></i>
+                    <span class="text-2xl font-bold tracking-wider">TS EMPIRE</span>
+                </div>
+                <!-- Desktop Nav -->
+                <div class="hidden md:flex space-x-8 text-sm font-medium">
+                    <a href="#home" class="hover:text-brand-accent transition">Home</a>
+                    <a href="#about" class="hover:text-brand-accent transition">About Us</a>
+                    <a href="#services" class="hover:text-brand-accent transition">Services</a>
+                    <a href="#gallery" class="hover:text-brand-accent transition">Gallery</a>
+                    <a href="#reviews" class="hover:text-brand-accent transition">Reviews</a>
+                    <a href="#contact" class="hover:text-brand-accent transition">Contact</a>
+                </div>
+                <!-- Action Button -->
+                <div class="hidden md:block">
+                    <a href="tel:8010337209" class="bg-brand-accent hover:bg-brand-hover text-white px-5 py-2.5 rounded-lg text-sm font-semibold transition shadow-md">
+                        <i class="fa-solid fa-phone mr-2"></i>Call Now
+                    </a>
+                </div>
+                <!-- Mobile Menu Button -->
+                <div class="md:hidden">
+                    <button id="menu-btn" class="text-white focus:outline-none focus:text-brand-accent">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-t border-slate-800 transition-all duration-300">
+            <div class="px-4 pt-2 pb-4 space-y-2 text-base">
+                <a href="#home" class="block py-2 hover:text-brand-accent transition">Home</a>
+                <a href="#about" class="block py-2 hover:text-brand-accent transition">About Us</a>
+                <a href="#services" class="block py-2 hover:text-brand-accent transition">Services</a>
+                <a href="#gallery" class="block py-2 hover:text-brand-accent transition">Gallery</a>
+                <a href="#reviews" class="block py-2 hover:text-brand-accent transition">Reviews</a>
+                <a href="#contact" class="block py-2 hover:text-brand-accent transition">Contact</a>
+                <div class="pt-4 flex flex-col gap-2">
+                    <a href="tel:8010337209" class="text-center bg-brand-accent text-white py-2.5 rounded-lg font-semibold"><i class="fa-solid fa-phone mr-2"></i>Call</a>
+                    <a href="https://wa.me/918010337209" target="_blank" class="text-center bg-green-600 text-white py-2.5 rounded-lg font-semibold"><i class="fa-brands fa-whatsapp mr-2"></i>WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative bg-brand-blue text-white min-h-[85vh] flex items-center justify-center bg-cover bg-center" style="background-image: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.95)), url('https://images.unsplash.com/photo-1601524909162-be87252be298?auto=format&fit=crop&q=80&w=1200');">
+        <div class="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
+            <span class="text-brand-accent font-semibold tracking-widest text-sm uppercase bg-blue-500/10 px-4 py-2 rounded-full border border-blue-500/20">Professional Tech Solutions</span>
+            <h1 class="text-4xl sm:text-6xl font-extrabold mt-6 tracking-tight">TS EMPIRE</h1>
+            <p class="text-lg sm:text-2xl font-light text-blue-200 mt-4 max-w-2xl mx-auto flex flex-wrap justify-center gap-3">
+                <span>Fast</span> • <span>Reliable</span> • <span>Professional Mobile Repairing Services</span>
+            </p>
+            <p class="text-gray-300 mt-6 text-base sm:text-lg max-w-xl mx-auto leading-relaxed">
+                "Your trusted destination for smartphone repairs, screen replacement, battery replacement, software solutions, and accessories."
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row justify-center gap-4">
+                <a href="tel:8010337209" class="flex items-center justify-center gap-2 bg-brand-accent hover:bg-brand-hover text-white px-8 py-4 rounded-xl text-lg font-bold shadow-lg transition transform hover:-translate-y-0.5">
+                    <i class="fa-solid fa-phone text-xl"></i> Call Now
+                </a>
+                <a href="https://wa.me/918010337209" target="_blank" class="flex items-center justify-center gap-2 bg-green-600 hover:bg-green-700 text-white px-8 py-4 rounded-xl text-lg font-bold shadow-lg transition transform hover:-translate-y-0.5">
+                    <i class="fa-brands fa-whatsapp text-xl"></i> WhatsApp Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us & Why Choose Us Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">About Us</h2>
+                <div class="h-1 w-20 bg-brand-accent mx-auto mt-4 rounded-full"></div>
+                <p class="text-gray-600 mt-6 text-lg leading-relaxed">
+                    <strong>TS Empire</strong> is a trusted mobile repairing center near Shahad Station, Kalyan. We specialize in repairing all smartphone brands with quality service, experienced technicians, and affordable pricing.
+                </p>
+            </div>
+
+            <!-- Why Choose Us Grid -->
+            <div class="mt-12">
+                <h3 class="text-2xl font-bold text-gray-900 text-center mb-10">Why Choose Us?</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Point 1 -->
+                    <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100 flex gap-4 shadow-sm hover:shadow-md transition">
+                        <div class="flex-shrink-0 bg-blue-100 text-brand-accent h-12 w-12 rounded-xl flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-user-gear"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg text-gray-900">Expert Technicians</h4>
+                            <p class="text-gray-600 mt-1 text-sm">Highly skilled professionals who understand your device Inside out.</p>
+                        </div>
+                    </div>
+                    <!-- Point 2 -->
+                    <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100 flex gap-4 shadow-sm hover:shadow-md transition">
+                        <div class="flex-shrink-0 bg-blue-100 text-brand-accent h-12 w-12 rounded-xl flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-microchip"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg text-gray-900">Genuine Spare Parts</h4>
+                            <p class="text-gray-600 mt-1 text-sm">We only use top-grade and authentic parts for long-lasting performance.</p>
+                        </div>
+                    </div>
+                    <!-- Point 3 -->
+                    <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100 flex gap-4 shadow-sm hover:shadow-md transition">
+                        <div class="flex-shrink-0 bg-blue-100 text-brand-accent h-12 w-12 rounded-xl flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg text-gray-900">Quick Repairs</h4>
+                            <p class="text-gray-600 mt-1 text-sm">Don't wait for days. Get your device fixed swiftly with express service.</p>
+                        </div>
+                    </div>
+                    <!-- Point 4 -->
+                    <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100 flex gap-4 shadow-sm hover:shadow-md transition">
+                        <div class="flex-shrink-0 bg-blue-100 text-brand-accent h-12 w-12 rounded-xl flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-indian-rupee-sign"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg text-gray-900">Affordable Prices</h4>
+                            <p class="text-gray-600 mt-1 text-sm">Premium services made budget-friendly with entirely transparent pricing.</p>
+                        </div>
+                    </div>
+                    <!-- Point 5 -->
+                    <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100 flex gap-4 shadow-sm hover:shadow-md transition">
+                        <div class="flex-shrink-0 bg-blue-100 text-brand-accent h-12 w-12 rounded-xl flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-face-smile"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg text-gray-900">Customer Satisfaction</h4>
+                            <p class="text-gray-600 mt-1 text-sm">Our primary metric is your happiness and hassle-free tech life.</p>
+                        </div>
+                    </div>
+                    <!-- Point 6 -->
+                    <div class="bg-gray-50 p-6 rounded-2xl border border-gray-100 flex gap-4 shadow-sm hover:shadow-md transition">
+                        <div class="flex-shrink-0 bg-blue-100 text-brand-accent h-12 w-12 rounded-xl flex items-center justify-center text-xl">
+                            <i class="fa-solid fa-shield-halved"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-lg text-gray-900">Warranty on Selected Repairs</h4>
+                            <p class="text-gray-600 mt-1 text-sm">Rest assured with secure warranty protection on specified jobs.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">Our Services</h2>
+                <div class="h-1 w-20 bg-brand-accent mx-auto mt-4 rounded-full"></div>
+                <p class="text-gray-600 mt-4 text-base">Comprehensive fixes and technical support for all major phone models.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <!-- Service 1 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200/60 hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="text-brand-accent text-3xl mb-4"><i class="fa-solid fa-mobile-screen"></i></div>
+                        <h3 class="font-bold text-lg text-gray-900 mb-2">Screen Replacement</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Cracked or broken screen replacement for all major brands.</p>
+                    </div>
+                </div>
+                <!-- Service 2 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200/60 hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="text-brand-accent text-3xl mb-4"><i class="fa-solid fa-battery-three-quarters"></i></div>
+                        <h3 class="font-bold text-lg text-gray-900 mb-2">Battery Replacement</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">High-quality battery replacement paired with safety & stability testing.</p>
+                    </div>
+                </div>
+                <!-- Service 3 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200/60 hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="text-brand-accent text-3xl mb-4"><i class="fa-solid fa-charging-station"></i></div>
+                        <h3 class="font-bold text-lg text-gray-900 mb-2">Charging Port Repair</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Fast diagnosis and robust charging solutions for loose or dead ports.</p>
+                    </div>
+                </div>
+                <!-- Service 4 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200/60 hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="text-brand-accent text-3xl mb-4"><i class="fa-solid fa-volume-high"></i></div>
+                        <h3 class="font-bold text-lg text-gray-900 mb-2">Speaker & Mic Repair</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Audio-related issues like muffled sounds or dead mics fixed professionally.</p>
+                    </div>
+                </div>
+                <!-- Service 5 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200/60 hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="text-brand-accent text-3xl mb-4"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3 class="font-bold text-lg text-gray-900 mb-2">Software Services</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">OS flashing, device unlocking, official updates, and deep troubleshooting.</p>
+                    </div>
+                </div>
+                <!-- Service 6 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200/60 hover:shadow-lg transition flex flex-col justify-between">
+                    <div>
+                        <div class="text-brand-accent text-3xl mb-4"><i class="fa-solid fa-droplet-slash"></i></div>
+                        <h3 class="font-bold text-lg text-gray-900 mb-2">Water Damage Repair</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Advanced internal ultra-sonic cleaning and component recovery solutions.</p>
+                    </div>
+                </div>
+                <!-- Service 7 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200/60 hover:shadow-lg transition flex flex-col justify-between sm:col-span-2 lg:col-span-1 xl:col-span-2">
+                    <div>
+                        <div class="text-brand-accent text-3xl mb-4"><i class="fa-solid fa-plug"></i></div>
+                        <h3 class="font-bold text-lg text-gray-900 mb-2">Accessories</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed">Premium chargers, high-fidelity earphones, strong tempered glass, stylish protective covers, and more.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">Gallery</h2>
+                <div class="h-1 w-20 bg-brand-accent mx-auto mt-4 rounded-full"></div>
+                <p class="text-gray-600 mt-4 text-base">A glimpse into our store, high-tech tools, and product lineups.</p>
+            </div>
+
+            <!-- Grid Layout for Gallery -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Shop Front -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-md h-64 bg-gray-200">
+                    <img src="https://images.unsplash.com/photo-1580913201147-6b755c73ec5a?auto=format&fit=crop&q=80&w=600" alt="Shop Front" class="object-cover w-full h-full group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-end p-6">
+                        <span class="text-white font-semibold text-lg">Shop Front</span>
+                    </div>
+                </div>
+                <!-- Repair Work -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-md h-64 bg-gray-200">
+                    <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&q=80&w=600" alt="Repair Work" class="object-cover w-full h-full group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-end p-6">
+                        <span class="text-white font-semibold text-lg">Repair Work Bench</span>
+                    </div>
+                </div>
+                <!-- Customer Service Area -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-md h-64 bg-gray-200">
+                    <img src="https://images.unsplash.com/photo-1556742044-3c52d6e88c62?auto=format&fit=crop&q=80&w=600" alt="Customer Service Area" class="object-cover w-full h-full group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-end p-6">
+                        <span class="text-white font-semibold text-lg">Customer Service Desk</span>
+                    </div>
+                </div>
+                <!-- Accessories Display -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-md h-64 bg-gray-200 lg:col-span-1">
+                    <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?auto=format&fit=crop&q=80&w=600" alt="Accessories Display" class="object-cover w-full h-full group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-end p-6">
+                        <span class="text-white font-semibold text-lg">Accessories Display</span>
+                    </div>
+                </div>
+                <!-- Before & After Repairs -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-md h-64 bg-gray-200 sm:col-span-2 lg:col-span-2">
+                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&q=80&w=800" alt="Before and After Repairs" class="object-cover w-full h-full group-hover:scale-105 transition duration-300">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex items-end p-6">
+                        <span class="text-white font-semibold text-lg">Before & After Repairs</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section id="reviews" class="py-20 bg-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">Customer Reviews</h2>
+                <div class="h-1 w-20 bg-brand-accent mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Review 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-200/80 relative">
+                    <div class="text-amber-400 space-x-1 mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 italic">"Excellent service and quick repair."</p>
+                    <div class="mt-6 flex items-center gap-3">
+                        <div class="h-10 w-10 rounded-full bg-brand-accent text-white font-bold flex items-center justify-center">R</div>
+                        <span class="font-semibold text-gray-900 text-sm">Rahul S.</span>
+                    </div>
+                </div>
+                <!-- Review 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-200/80 relative">
+                    <div class="text-amber-400 space-x-1 mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 italic">"Affordable pricing and professional staff."</p>
+                    <div class="mt-6 flex items-center gap-3">
+                        <div class="h-10 w-10 rounded-full bg-brand-accent text-white font-bold flex items-center justify-center">A</div>
+                        <span class="font-semibold text-gray-900 text-sm">Amit M.</span>
+                    </div>
+                </div>
+                <!-- Review 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-200/80 relative">
+                    <div class="text-amber-400 space-x-1 mb-4">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-gray-700 italic">"Best mobile repairing shop near Shahad."</p>
+                    <div class="mt-6 flex items-center gap-3">
+                        <div class="h-10 w-10 rounded-full bg-brand-accent text-white font-bold flex items-center justify-center">P</div>
+                        <span class="font-semibold text-gray-900 text-sm">Priya K.</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Visit Us Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-3xl sm:text-4xl font-bold text-gray-900">Visit Us / Contact</h2>
+                <div class="h-1 w-20 bg-brand-accent mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
+                <!-- Details Card -->
+                <div class="bg-brand-blue text-white p-8 sm:p-10 rounded-3xl shadow-xl">
+                    <h3 class="text-2xl font-bold tracking-wide mb-6">TS EMPIRE</h3>
+                    
+                    <div class="space-y-6">
+                        <!-- Location -->
+                        <div class="flex items-start gap-4">
+                            <div class="bg-blue-500/10 text-brand-accent border border-blue-500/20 p-3 rounded-xl mt-1">
+                                <i class="fa-solid fa-location-dot text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-gray-400 text-xs font-semibold uppercase tracking-wider">Address</h4>
+                                <p class="text-gray-100 font-medium mt-1">Shahad Station Near Kalyan</p>
+                            </div>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="flex items-start gap-4">
+                            <div class="bg-blue-500/10 text-brand-accent border border-blue-500/20 p-3 rounded-xl mt-1">
+                                <i class="fa-solid fa-phone text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-gray-400 text-xs font-semibold uppercase tracking-wider">Phone Call</h4>
+                                <a href="tel:8010337209" class="text-brand-accent hover:underline font-bold text-lg block mt-1">8010337209</a>
+                            </div>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="flex items-start gap-4">
+                            <div class="bg-blue-500/10 text-brand-accent border border-blue-500/20 p-3 rounded-xl mt-1">
+                                <i class="fa-solid fa-envelope text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-gray-400 text-xs font-semibold uppercase tracking-wider">Email Address</h4>
+                                <a href="mailto:jaishreeram99542@gmail.com" class="text-gray-100 hover:text-brand-accent font-medium mt-1 break-all block">jaishreeram99542@gmail.com</a>
+                            </div>
+                        </div>
+
+                        <!-- Business Hours -->
+                        <div class="flex items-start gap-4 pt-4 border-t border-slate-800">
+                            <div class="bg-blue-500/10 text-emerald-400 border border-emerald-500/20 p-3 rounded-xl mt-1">
+                                <i class="fa-solid fa-clock text-xl"></i>
+                            </div>
+                            <div>
+                                <h4 class="text-gray-400 text-xs font-semibold uppercase tracking-wider">Business Hours</h4>
+                                <p class="text-emerald-400 font-bold mt-1">Monday – Sunday:</p>
+                                <p class="text-gray-200 text-sm font-medium">9:00 AM – 9:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Instant Action Box -->
+                <div class="bg-gray-50 border border-gray-200 p-8 sm:p-10 rounded-3xl h-full flex flex-col justify-center">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Need Quick Assistance?</h3>
+                    <p class="text-gray-600 mb-8">Skip the queues and connect with us directly over call or WhatsApp for quick pricing details and repair estimates.</p>
+                    
+                    <div class="space-y-4">
+                        <a href="tel:8010337209" class="flex items-center justify-center gap-3 w-full bg-brand-accent hover:bg-brand-hover text-white font-bold py-4 rounded-xl transition shadow-md">
+                            <i class="fa-solid fa-phone-flip"></i> Call 8010337209
+                        </a>
+                        <a href="https://wa.me/918010337209" target="_blank" class="flex items-center justify-center gap-3 w-full bg-green-600 hover:bg-green-700 text-white font-bold py-4 rounded-xl transition shadow-md">
+                            <i class="fa-brands fa-whatsapp text-xl"></i> Message on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-blue text-white pt-12 pb-6 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-slate-800 text-center md:text-left items-center">
+                <!-- Branding -->
+                <div>
+                    <h3 class="text-xl font-bold tracking-wider">TS EMPIRE</h3>
+                    <p class="text-xs text-blue-400 font-semibold tracking-widest mt-1 uppercase">Quality | Trust | Excellence</p>
+                </div>
+                <!-- Links -->
+                <div class="flex justify-center space-x-6 text-sm text-gray-400">
+                    <a href="#about" class="hover:text-white transition">About</a>
+                    <a href="#services" class="hover:text-white transition">Services</a>
+                    <a href="#gallery" class="hover:text-white transition">Gallery</a>
+                    <a href="#contact" class="hover:text-white transition">Contact</a>
+                </div>
+                <!-- Direct Contacts -->
+                <div class="text-sm text-gray-400 md:text-right space-y-1">
+                    <p><i class="fa-solid fa-phone mr-2 text-brand-accent"></i>8010337209</p>
+                    <p><i class="fa-brands fa-whatsapp mr-2 text-green-500"></i>8010337209</p>
+                    <p class="break-all"><i class="fa-solid fa-envelope mr-2 text-brand-accent"></i>jaishreeram99542@gmail.com</p>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <div class="pt-6 text-center text-xs text-gray-500">
+                <p>&copy; 2026 TS Empire. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Toggle Script -->
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close menu upon clicking any link inside it
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
